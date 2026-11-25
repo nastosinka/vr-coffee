@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 256 256" fill="none" stroke-linecap="round" stroke-linejoin="round"><title>Половинка кокоса — контур без заливки</title><g stroke="#75513D" stroke-width="8" transform="rotate(-17 128 130)">
+<path d="M45 116 C52 188 76 215 127 224 C180 215 206 187 211 116"/>
+<ellipse cx="128" cy="116" rx="83" ry="40"/>
+<ellipse cx="128" cy="116" rx="60" ry="25" stroke-width="7"/>
+<path d="M84 189 C95 199 107 206 123 210" stroke-width="6"/>
+<path d="M159 196 C172 191 182 183 189 172" stroke-width="6"/>
+</g></svg>
