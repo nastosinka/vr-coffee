@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 256 256" fill="none" stroke-linecap="round" stroke-linejoin="round"><title>Палочки корицы — коричневые контуры</title><g transform="rotate(-23 128 128)" stroke="#98603D" stroke-width="8">
+<path d="M75 65 H208 Q225 65 225 84 Q225 103 208 103 H75"/>
+<ellipse cx="75" cy="84" rx="26" ry="21"/>
+<path d="M84 93 C69 99 59 89 64 79 C68 71 82 72 84 80 C86 86 79 88 75 84" stroke-width="7"/>
+<path d="M119 76 H203" stroke-width="5"/>
+<path d="M75 144 H207 Q226 144 226 163 Q226 182 207 182 H75"/>
+<ellipse cx="75" cy="163" rx="26" ry="21"/>
+<path d="M84 172 C69 178 59 168 64 158 C68 150 82 151 84 159 C86 165 79 167 75 163" stroke-width="7"/>
+<path d="M120 155 H203" stroke-width="5"/>
+</g></svg>
