@@ -55,7 +55,18 @@ public static class GameplayUiBuilder
         controller.timerText=CoverText(root,"Time",1266,777,118,62,Green,40,Beige,"0:00");
         NativeButton(root,"OpenRecipeBook",50,676,215,62,"Книга рецептов",controller.OpenRecipeBook);
         NativeButton(root,"OpenSettings",50,598,215,62,"Настройки",controller.OpenSettings);
-        controller.recipePanel=FullArtwork(root,"RecipeBook","Книга рецептов");
+        // The dimmer fills the actual canvas, not the fixed Figma frame.
+        var dim = Rect(canvas.transform,"DimBackground",0,0,0,0);
+        dim.anchorMin=Vector2.zero; dim.anchorMax=Vector2.one;
+        dim.pivot=new Vector2(.5f,.5f); dim.offsetMin=dim.offsetMax=Vector2.zero;
+        dim.gameObject.AddComponent<Image>().color=new Color32(0,0,0,128);
+        controller.dimBackground=dim.gameObject;
+        controller.dimBackground.SetActive(false);
+        // Modal artwork keeps its original coordinates and is drawn above the dimmer.
+        var modal=Rect(canvas.transform,"ModalFrame",0,0,1440,900);
+        modal.anchorMin=modal.anchorMax=modal.pivot=new Vector2(.5f,.5f);
+        modal.anchoredPosition=Vector2.zero;
+        controller.recipePanel=FullArtwork(modal,"RecipeBook","RecipeBook_NoBackdrop");
         var book=controller.recipePanel.transform;
         controller.recipeTitle=CoverText(book,"RecipeTitle",395,304,300,91,new Color32(200,173,133,255),25,Green,"");
         // The source mockup contains a grey image placeholder; show the provided coffee icon here.
@@ -78,7 +89,7 @@ public static class GameplayUiBuilder
             Recipe("Любимый напиток Джейкоба","Синяя (американо)","Не используется","Кокосовая стружка","americano_blue",null,"coconut"),
             Recipe("Любимый напиток Чарли","Чёрная (эспрессо)","Не используется","Не используется","espresso_red",null,null)
         };
-        controller.settingsPanel=FullArtwork(root,"SettingsPanel","Настройки");
+        controller.settingsPanel=FullArtwork(modal,"SettingsPanel","Settings_NoBackdrop");
         var settings=controller.settingsPanel.transform;
         controller.musicSlider=Volume(settings,"Music",399,controller.ChangeMusic);
         controller.effectsSlider=Volume(settings,"Effects",471,controller.ChangeEffects);
