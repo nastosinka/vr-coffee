@@ -20,6 +20,7 @@ namespace VRCoffee.UI
         public CoffeeRecipe[] recipes;
         public Text drinkText, dessertText, coinsText, timerText;
         public GameObject recipePanel, settingsPanel, completedPanel;
+        public GameObject dimBackground;
         public Text recipeTitle, buttonText, syrupText, toppingText, pageText;
         public Image buttonIcon, syrupIcon, toppingIcon, recipePicture;
         public Slider musicSlider, effectsSlider;
@@ -103,13 +104,28 @@ namespace VRCoffee.UI
         void OpenModal()
         {
             if(modalOpen) return;
-            modalOpen=true; previousTimeScale=Time.timeScale;
-            previousCursor=Cursor.lockState; previousCursorVisible=Cursor.visible;
-            Time.timeScale=0; Cursor.lockState=CursorLockMode.None; Cursor.visible=true;
+
+            modalOpen = true;
+
+            if(dimBackground != null)
+                dimBackground.SetActive(true);
+
+            previousTimeScale = Time.timeScale;
+            previousCursor = Cursor.lockState;
+            previousCursorVisible = Cursor.visible;
+
+            Time.timeScale = 0;
+            Cursor.lockState = CursorLockMode.None;
+            Cursor.visible = true;
         }
         public void ClosePanels()
         {
-            recipePanel.SetActive(false); settingsPanel.SetActive(false);
+            recipePanel.SetActive(false);
+            settingsPanel.SetActive(false);
+
+            if(dimBackground != null)
+                dimBackground.SetActive(false);
+
             RestoreGame();
         }
         void RestoreGame()
