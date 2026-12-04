@@ -6,6 +6,7 @@ public class GameSessionManager : MonoBehaviour
 {
     [SerializeField, Min(1f)]
     private float shiftDuration = 10f;
+    [SerializeField] private OrderManager orderManager;
 
     private float remainingTime;
     private bool shiftEnded;
@@ -54,7 +55,18 @@ public class GameSessionManager : MonoBehaviour
 
         shiftEnded = true;
 
-        ShiftScreenController.SetResults(0, 0, 0);
+        if (orderManager != null)
+        {
+            ShiftScreenController.SetResults(
+                orderManager.Coins,
+                orderManager.CompletedOrders,
+                orderManager.Mistakes
+            );
+        }
+        else
+        {
+            ShiftScreenController.SetResults(0, 0, 0);
+        }
 
         SceneManager.LoadScene(
             ShiftScreenController.ResultsScene
