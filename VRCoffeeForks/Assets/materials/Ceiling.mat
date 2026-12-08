@@ -36,16 +36,16 @@ Material:
     RenderType: Opaque
   disabledShaderPasses:
   - MOTIONVECTORS
-  m_LockedProperties: 
+  m_LockedProperties: _BumpMap
   m_SavedProperties:
     serializedVersion: 3
     m_TexEnvs:
     - _BaseMap:
-        m_Texture: {fileID: 2800000, guid: ce1340f06da434197ab46128ec2f6d8c, type: 3}
+        m_Texture: {fileID: 2800000, guid: f1fb6a07ab4d94e2a92054cfbb643e1a, type: 3}
         m_Scale: {x: 4, y: 4}
         m_Offset: {x: 0, y: 0}
     - _BumpMap:
-        m_Texture: {fileID: 2800000, guid: 5349de61f45ed4c2ebee712034954704, type: 3}
+        m_Texture: {fileID: 2800000, guid: fb85341357224454492ec5471ac72cc6, type: 3}
         m_Scale: {x: 1, y: 1}
         m_Offset: {x: 0, y: 0}
     - _DetailAlbedoMap:
@@ -65,11 +65,11 @@ Material:
         m_Scale: {x: 1, y: 1}
         m_Offset: {x: 0, y: 0}
     - _MainTex:
-        m_Texture: {fileID: 2800000, guid: ce1340f06da434197ab46128ec2f6d8c, type: 3}
+        m_Texture: {fileID: 2800000, guid: f1fb6a07ab4d94e2a92054cfbb643e1a, type: 3}
         m_Scale: {x: 4, y: 4}
         m_Offset: {x: 0, y: 0}
     - _MetallicGlossMap:
-        m_Texture: {fileID: 2800000, guid: 17c5dd1d8e6d24856bc28322c352e0cc, type: 3}
+        m_Texture: {fileID: 2800000, guid: cfc8f546baf994badb124ea4d6ea312d, type: 3}
         m_Scale: {x: 1, y: 1}
         m_Offset: {x: 0, y: 0}
     - _OcclusionMap:
