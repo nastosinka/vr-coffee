@@ -123,12 +123,9 @@ GameObject:
   m_Component:
   - component: {fileID: 4490989727319096}
   - component: {fileID: 1620932090283003655}
-  - component: {fileID: 5023616760294706282}
-  - component: {fileID: 8632408032028172313}
-  - component: {fileID: 4516809068504016104}
   - component: {fileID: 3532385642832552677}
   - component: {fileID: 2747557519899605079}
-  - component: {fileID: 5222321092571858173}
+  - component: {fileID: 2065202705822038796}
   m_Layer: 0
   m_Name: PW_cup03
   m_TagString: Untagged
@@ -156,54 +153,6 @@ Transform:
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!114 &1620932090283003655
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 1650136411708890}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 7368470665a14473ea66d9db6ad9a116, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::Cup
-  isFilled: 0
-  coffeeBase: 
-  syrup: 
-  topping: 
---- !u!114 &5023616760294706282
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 1650136411708890}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 7368470665a14473ea66d9db6ad9a116, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::Cup
-  isFilled: 0
-  coffeeBase: 
-  syrup: 
-  topping: 
---- !u!114 &8632408032028172313
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 1650136411708890}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 7368470665a14473ea66d9db6ad9a116, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::Cup
-  isFilled: 0
-  coffeeBase: 
-  syrup: 
-  topping: 
---- !u!114 &4516809068504016104
 MonoBehaviour:
   m_ObjectHideFlags: 0
   m_CorrespondingSourceObject: {fileID: 0}
@@ -376,7 +325,7 @@ MonoBehaviour:
   m_LimitAngularVelocity: 0
   m_MaxLinearVelocityDelta: 10
   m_MaxAngularVelocityDelta: 20
---- !u!114 &5222321092571858173
+--- !u!114 &2065202705822038796
 MonoBehaviour:
   m_ObjectHideFlags: 0
   m_CorrespondingSourceObject: {fileID: 0}
@@ -385,13 +334,9 @@ MonoBehaviour:
   m_GameObject: {fileID: 1650136411708890}
   m_Enabled: 1
   m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 7368470665a14473ea66d9db6ad9a116, type: 3}
+  m_Script: {fileID: 11500000, guid: 21eb2650b8e6a40478e3cfd69f76ef5f, type: 3}
   m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::Cup
-  isFilled: 0
-  coffeeBase: 
-  syrup: 
-  topping: 
+  m_EditorClassIdentifier: Assembly-CSharp::CupReset
 --- !u!1 &3563305276658596255
 GameObject:
   m_ObjectHideFlags: 0

@@ -1871,7 +1871,7 @@ GameObject:
   - component: {fileID: 487599093}
   m_Layer: 0
   m_Name: Floor
-  m_TagString: Untagged
+  m_TagString: Floor
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
@@ -4126,7 +4126,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 9d800d8d32df44fb6bdc57a485316e82, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::GameSessionManager
-  shiftDuration: 600
+  shiftDuration: 10
   orderManager: {fileID: 0}
 --- !u!4 &860238885
 Transform:
