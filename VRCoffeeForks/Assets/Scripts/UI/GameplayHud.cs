@@ -110,6 +110,9 @@ namespace VRCoffee.UI
             if(dimBackground != null)
                 dimBackground.SetActive(true);
 
+            var vrCanvas = GetComponent<VrUiCanvas>();
+            if(vrCanvas) vrCanvas.Recenter();
+
             previousTimeScale = Time.timeScale;
             previousCursor = Cursor.lockState;
             previousCursorVisible = Cursor.visible;

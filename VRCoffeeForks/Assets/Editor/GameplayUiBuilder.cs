@@ -108,6 +108,7 @@ public static class GameplayUiBuilder
         }
         controller.completedPanel.GetComponent<Image>().raycastTarget=false;
         controller.recipePanel.SetActive(false); controller.settingsPanel.SetActive(false); controller.completedPanel.SetActive(false);
+        VrUiSetup.Configure(canvas.gameObject);
         PrefabUtility.SaveAsPrefabAsset(canvas.gameObject,Prefab);
         // Review scene for the UI only; no edits to the team's coffee shop scene.
         var camera=new GameObject("Main Camera",typeof(Camera),typeof(AudioListener)).GetComponent<Camera>();

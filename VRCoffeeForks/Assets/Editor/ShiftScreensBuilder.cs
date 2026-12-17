@@ -103,7 +103,9 @@ public static class ShiftScreensBuilder
         background.raycastTarget = false;
         var controller = new GameObject("ScreenController").AddComponent<ShiftScreenController>();
         populate(frame,controller);
-        new GameObject("EventSystem",typeof(EventSystem),typeof(InputSystemUIInputModule));
+        var events = new GameObject("EventSystem",typeof(EventSystem),typeof(InputSystemUIInputModule));
+        events.transform.SetParent(canvas.transform,false);
+        VrUiSetup.Configure(canvas.gameObject);
         EditorSceneManager.SaveScene(UnityEngine.SceneManagement.SceneManager.GetActiveScene(),"Assets/Scenes/"+name+".unity");
     }
     static RectTransform Rect(Transform parent,string name,float x,float y,float width,float height)
