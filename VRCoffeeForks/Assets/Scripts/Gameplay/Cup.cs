@@ -41,6 +41,35 @@ public class Cup : MonoBehaviour
         );
     }
 
+    public void AddSyrup(string ingredient)
+    {
+        if (!isFilled || Time.timeScale == 0f)
+            return;
+
+        if (!string.IsNullOrEmpty(syrup) &&
+            syrup != "Не используется")
+            return;
+
+        syrup = ingredient;
+        UpdateVisuals();
+
+        Debug.Log("Syrup added: " + syrup);
+    }
+
+    public void AddTopping(string ingredient)
+    {
+        if (!isFilled || Time.timeScale == 0f)
+            return;
+
+        if (!string.IsNullOrEmpty(topping) &&
+            topping != "Не используется")
+            return;
+
+        topping = ingredient;
+        UpdateVisuals();
+
+        Debug.Log("Topping added: " + topping);
+    }
     public void Clear()
     {
         isFilled = false;
