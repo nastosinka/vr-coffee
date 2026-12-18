@@ -4256,7 +4256,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::GameSessionManager
   shiftDuration: 60
-  orderManager: {fileID: 0}
+  orderManager: {fileID: 213352478}
 --- !u!4 &860238885
 Transform:
   m_ObjectHideFlags: 0
