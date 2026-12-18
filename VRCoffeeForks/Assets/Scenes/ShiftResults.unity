@@ -131,6 +131,7 @@ GameObject:
   - component: {fileID: 2179661}
   - component: {fileID: 2179660}
   - component: {fileID: 2179659}
+  - component: {fileID: 2179662}
   m_Layer: 0
   m_Name: Canvas
   m_TagString: Untagged
@@ -221,6 +222,21 @@ Canvas:
   m_SortingLayerID: 0
   m_SortingOrder: 0
   m_TargetDisplay: 0
+--- !u!114 &2179662
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2179657}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 99dd26a8221af46e484560daf6968509, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::VRCoffee.UI.VrMenuCanvas
+  xrRigPrefab: {fileID: 1717954561962503725, guid: f6336ac4ac8b4d34bc5072418cdc62a0, type: 3}
+  distance: 1.6
+  width: 2.2
 --- !u!1 &274680564
 GameObject:
   m_ObjectHideFlags: 0
@@ -758,7 +774,7 @@ MonoBehaviour:
     m_FontStyle: 0
     m_BestFit: 0
     m_MinSize: 10
-    m_MaxSize: 40
+    m_MaxSize: 64
     m_Alignment: 4
     m_AlignByGeometry: 0
     m_RichText: 1
@@ -996,7 +1012,7 @@ MonoBehaviour:
     m_FontStyle: 0
     m_BestFit: 0
     m_MinSize: 10
-    m_MaxSize: 40
+    m_MaxSize: 64
     m_Alignment: 4
     m_AlignByGeometry: 0
     m_RichText: 1
@@ -1075,7 +1091,7 @@ MonoBehaviour:
     m_FontStyle: 0
     m_BestFit: 0
     m_MinSize: 10
-    m_MaxSize: 40
+    m_MaxSize: 64
     m_Alignment: 4
     m_AlignByGeometry: 0
     m_RichText: 1

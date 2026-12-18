@@ -123,12 +123,9 @@ GameObject:
   m_Component:
   - component: {fileID: 4490989727319096}
   - component: {fileID: 1620932090283003655}
-  - component: {fileID: 5023616760294706282}
-  - component: {fileID: 8632408032028172313}
-  - component: {fileID: 4516809068504016104}
   - component: {fileID: 3532385642832552677}
   - component: {fileID: 2747557519899605079}
-  - component: {fileID: 5222321092571858173}
+  - component: {fileID: 2065202705822038796}
   m_Layer: 0
   m_Name: PW_cup03
   m_TagString: Untagged
@@ -171,54 +168,22 @@ MonoBehaviour:
   coffeeBase: 
   syrup: 
   topping: 
---- !u!114 &5023616760294706282
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 1650136411708890}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 7368470665a14473ea66d9db6ad9a116, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::Cup
-  isFilled: 0
-  coffeeBase: 
-  syrup: 
-  topping: 
---- !u!114 &8632408032028172313
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 1650136411708890}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 7368470665a14473ea66d9db6ad9a116, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::Cup
-  isFilled: 0
-  coffeeBase: 
-  syrup: 
-  topping: 
---- !u!114 &4516809068504016104
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 1650136411708890}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 7368470665a14473ea66d9db6ad9a116, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::Cup
-  isFilled: 0
-  coffeeBase: 
-  syrup: 
-  topping: 
+  coffeeMaterials:
+  - {fileID: 2100000, guid: 26242b880ce4a4f04a5d39ddb667db88, type: 2}
+  - {fileID: 2100000, guid: 81c77912a369a4a578f4f490456e94fd, type: 2}
+  - {fileID: 2100000, guid: ba5395692a8174aa99ca405f9cfa61ed, type: 2}
+  - {fileID: 2100000, guid: f4f29022341714e259e7407e4a1cd39c, type: 2}
+  - {fileID: 2100000, guid: 733460709a8e54e4483556b0c4d3d288, type: 2}
+  - {fileID: 2100000, guid: ba4347c21cf154c2fb12ebe5e3780d47, type: 2}
+  syrupMaterials:
+  - {fileID: 2100000, guid: 3ed197caf41ee4c2c9d239b5467b7845, type: 2}
+  - {fileID: 2100000, guid: 2adc8ae51382548ab8fbafe9e33c77ca, type: 2}
+  - {fileID: 2100000, guid: e1ed68386804d431f9745910c253966f, type: 2}
+  toppingMaterials:
+  - {fileID: 2100000, guid: 4de4a2b929e564446a6d0cbb700d332f, type: 2}
+  - {fileID: 2100000, guid: 188aa1e72110f455cb58bb0df6cc27e3, type: 2}
+  - {fileID: 2100000, guid: 3d57d8b78b8c5426183a8ea99fc9a564, type: 2}
+  - {fileID: 2100000, guid: 011053dd6d452452a930a66a0563f733, type: 2}
 --- !u!54 &3532385642832552677
 Rigidbody:
   m_ObjectHideFlags: 0
@@ -376,7 +341,7 @@ MonoBehaviour:
   m_LimitAngularVelocity: 0
   m_MaxLinearVelocityDelta: 10
   m_MaxAngularVelocityDelta: 20
---- !u!114 &5222321092571858173
+--- !u!114 &2065202705822038796
 MonoBehaviour:
   m_ObjectHideFlags: 0
   m_CorrespondingSourceObject: {fileID: 0}
@@ -385,13 +350,9 @@ MonoBehaviour:
   m_GameObject: {fileID: 1650136411708890}
   m_Enabled: 1
   m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 7368470665a14473ea66d9db6ad9a116, type: 3}
+  m_Script: {fileID: 11500000, guid: 21eb2650b8e6a40478e3cfd69f76ef5f, type: 3}
   m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::Cup
-  isFilled: 0
-  coffeeBase: 
-  syrup: 
-  topping: 
+  m_EditorClassIdentifier: Assembly-CSharp::CupReset
 --- !u!1 &3563305276658596255
 GameObject:
   m_ObjectHideFlags: 0

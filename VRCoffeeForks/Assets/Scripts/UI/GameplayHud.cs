@@ -103,12 +103,18 @@ namespace VRCoffee.UI
         }
         void OpenModal()
         {
-            if(modalOpen) return;
+            if (modalOpen)
+                return;
 
             modalOpen = true;
 
-            if(dimBackground != null)
-                dimBackground.SetActive(true);
+            var vrCanvas = GetComponent<VrUiCanvas>();
+
+            if (vrCanvas != null)
+                vrCanvas.SetModal(true);
+
+            if (dimBackground != null)
+                dimBackground.SetActive(vrCanvas == null);
 
             previousTimeScale = Time.timeScale;
             previousCursor = Cursor.lockState;
@@ -123,8 +129,13 @@ namespace VRCoffee.UI
             recipePanel.SetActive(false);
             settingsPanel.SetActive(false);
 
-            if(dimBackground != null)
+            if (dimBackground != null)
                 dimBackground.SetActive(false);
+
+            var vrCanvas = GetComponent<VrUiCanvas>();
+
+            if (vrCanvas != null)
+                vrCanvas.SetModal(false);
 
             RestoreGame();
         }
