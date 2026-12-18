@@ -20,6 +20,8 @@ namespace VRCoffee.UI
 
         private void Awake()
         {
+
+            ConfigureInput();
             Camera oldCamera = Camera.main;
 
             XROrigin origin =
@@ -124,22 +126,16 @@ namespace VRCoffee.UI
 
         private void ConfigureInput()
         {
-            EventSystem events = null;
+            GameObject eventObject =
+                GameObject.Find("GameplayEventSystem");
 
-            foreach (var candidate in
-                FindObjectsByType<EventSystem>(
-                    FindObjectsSortMode.None))
-            {
-                if (candidate.gameObject.scene == gameObject.scene)
-                {
-                    events = candidate;
-                    break;
-                }
-            }
+            EventSystem events = eventObject != null
+                ? eventObject.GetComponent<EventSystem>()
+                : EventSystem.current;
 
             if (events == null)
             {
-                events = new GameObject("EventSystem")
+                events = new GameObject("GameplayEventSystem")
                     .AddComponent<EventSystem>();
             }
 
@@ -160,6 +156,7 @@ namespace VRCoffee.UI
             }
 
             events.enabled = true;
+            EventSystem.current = events;
 
             foreach (var module in
                 events.GetComponents<BaseInputModule>())
@@ -183,18 +180,20 @@ namespace VRCoffee.UI
             xrModule.enableBuiltinActionsAsFallback = true;
 
             foreach (var ray in
-                FindObjectsByType<XRRayInteractor>(
-                    FindObjectsSortMode.None))
-            {
-                ray.enableUIInteraction = true;
-            }
-
-            foreach (var ray in
                 FindObjectsByType<NearFarInteractor>(
                     FindObjectsSortMode.None))
             {
+                ray.enableUIInteraction = false;
                 ray.enableUIInteraction = true;
+
+                if (ray.isActiveAndEnabled)
+                {
+                    xrModule.UnregisterInteractor(ray);
+                    xrModule.RegisterInteractor(ray);
+                }
             }
+
+            Debug.Log("Gameplay XR input configured!");
         }
     }
 }
